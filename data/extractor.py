@@ -891,7 +891,7 @@ class Extractor(Database):
                                     up_intv:str, gap_n_intv:int, summ_intv:str, 
                                     weather_interpolated:pd.DataFrame) -> pd.DataFrame:
         """
-        Obtain data from twomes database 
+        Obtain data from the NeedForHeat database 
         convert timestamps to the tz_home timezone 
         with outlier removal specific for each property
         interpolated with the int_intv
