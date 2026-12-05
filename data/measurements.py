@@ -28,8 +28,8 @@ class Measurements:
         gets a list of property_ids to speed up the query
         """
 
-        db_url_env = os.getenv("TWOMES_DB_URL")
-        assert db_url_env, 'Environment variable TWOMES_DB_URL not set. Format: user:pass@host:port/db '
+        db_url_env = os.getenv("NFH_DB_URL") or os.getenv("TWOMES_DB_URL")
+        assert db_url_env, 'Environment variable NFH_DB_URL not set. Format: user:pass@host:port/db '
 
         db = create_engine("mysql+mysqlconnector://"+db_url_env)
         
@@ -50,7 +50,7 @@ class Measurements:
         
         """
         in: 
-        - ids: list of ids (aka account.pseudonyms in the twomes database)
+        - ids: list of ids (aka account.pseudonyms in the NeedForHeat database)
         - first_day: timezone-aware date
         - last_day: , timezone-aware date; data is extracted until end of day
         - db_properties: list of properties to retrieve from database
@@ -61,8 +61,8 @@ class Measurements:
         -- timestamp: timezone-aware timestamp
         - columns = ['value', 'unit']:
         """
-        db_url_env = os.getenv("TWOMES_DB_URL")
-        assert db_url_env, 'Environment variable TWOMES_DB_URL not set. Format: user:pass@host:port/db '
+        db_url_env = os.getenv("NFH_DB_URL") or os.getenv("TWOMES_DB_URL")
+        assert db_url_env, 'Environment variable NFH_DB_URL not set. Format: user:pass@host:port/db '
 
         db = create_engine("mysql+mysqlconnector://"+db_url_env)
 
@@ -191,8 +191,8 @@ class Measurements:
         -- timestamp: timezone-aware timestamp
         - columns = ['value']:
         """
-        db_url_env = os.getenv("TWOMES_DB_URL")
-        assert db_url_env, 'Environment variable TWOMES_DB_URL not set. Format: user:pass@host:port/db '
+        db_url_env = os.getenv("NFH_DB_URL") or os.getenv("TWOMES_DB_URL")
+        assert db_url_env, 'Environment variable NFH_DB_URL not set. Format: user:pass@host:port/db '
 
         db = create_engine("mysql+mysqlconnector://"+db_url_env)
 
@@ -406,8 +406,8 @@ class Measurements:
         - last_day: , timezone-aware date; data is extracted until end of day
         out: dataframe with accounts and devices that provided data
         """
-        db_url_env = os.getenv("TWOMES_DB_URL")
-        assert db_url_env, 'Environment variable TWOMES_DB_URL not set. Format: user:pass@host:port/db '
+        db_url_env = os.getenv("NFH_DB_URL") or os.getenv("TWOMES_DB_URL")
+        assert db_url_env, 'Environment variable NFH_DB_URL not set. Format: user:pass@host:port/db '
 
         db = create_engine("mysql+mysqlconnector://"+db_url_env)
         
