@@ -130,7 +130,7 @@ This software is available under the [Apache 2.0 license](/LICENSE), Copyright 2
 
 ## Credits
 This software is a collaborative effort of:
-* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Bluesky [@henrgi.terhofte.net](https://bsky.app/profile/henrgi.terhofte.net)
 * Hossein Rahmani · [@HosseinRahmani64](https://github.com/HosseinRahmani64)
 
 It is partially based on earlier work by the following students:
@@ -142,7 +142,7 @@ It is partially based on earlier work by the following students:
 * Joery Grolleman · [@joerygrolleman](https://github.com/joerygrolleman)
 
 Product owner:
-* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Twitter [@HeNRGi](https://twitter.com/HeNRGi)
+* Henri ter Hofte · [@henriterhofte](https://github.com/henriterhofte) · Bluesky [@henrgi.terhofte.net](https://bsky.app/profile/henrgi.terhofte.net)
 
 We use and gratefully acknowlegde the efforts of the makers of the following source code and libraries:
 * [GEKKO Python](https://github.com/BYU-PRISM/GEKKO), by Advanced Process Solutions, LLC., licensed under [an MIT-style licence](https://github.com/BYU-PRISM/GEKKO/blob/master/LICENSE)
